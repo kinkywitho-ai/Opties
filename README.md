@@ -21,8 +21,8 @@ paru -S gpu-screen-recorder
 Clone and start Opties:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/opties.git
-cd opties
+git clone https://github.com/kinkywitho-ai/Opties.git
+cd Opties
 python3 Opties.py
 ```
 
